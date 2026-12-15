@@ -63,4 +63,5 @@ export default {
   'zhongwaiyinyueshenmei': '📚 中外音乐审美',
   'xianqinzhexue': '📚 先秦哲学',
   'yingshijuyishu': '🎬 影视剧艺术',
+  'zhonggongdangshi': '📕 中共党史',
 }
