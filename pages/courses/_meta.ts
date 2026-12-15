@@ -23,6 +23,7 @@ export default {
   'shujujiegou': '🌲 数据结构',
   'suanfa': '⚙️ 算法设计与分析',
   'jisuanjizucheng': '🖥️ 计算机组成与体系结构',
+  'shuziluojiyubujiansheji': '🔌 数字逻辑与部件设计',
   'shujukuyinlun': '🗄️ 数据库引论',
   'moshudianshiyan': '🔧 模数电实验',
   'rengongzhinengjichu': '🤖 人工智能基础',
