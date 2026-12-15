@@ -43,6 +43,7 @@ export default {
   'xigai': '📕 习概',
   'makesi': '📗 马克思主义基本原理',
   'maogai': '📗 毛概',
+  'sixiu': '📕 思想道德与法治',
   'songcidaodu': '📜 宋词导读',
   'fazhexueyuanlidaodu': '📚 《法哲学原理》导读',
   'gaigekaifangshi': '📚 改革开放史',
