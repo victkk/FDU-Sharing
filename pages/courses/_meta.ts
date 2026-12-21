@@ -15,6 +15,7 @@ export default {
   'daxuewuli': '⚡ 大学物理',
   'dianlujichu': '🔌 电路基础',
   'puhuaAshang': '🧪 普通化学A（上）',
+  'fenxihuaxue': '🧪 分析化学',
   
   // ===== 计算机专业课 =====
   'chengxusheji': '💻 程序设计',
