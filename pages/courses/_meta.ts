@@ -7,6 +7,7 @@ export default {
   'gaodengdaishu': '📈 高等代数',
   'gaodengshuxueA': '📐 高等数学A',
   'gailulun': '🎲 概率论与数理统计',
+  'suijixianxiangyugailv': '🎲 随机现象与概率',
   'jingyuantongjixue': '📊 经院统计学',
   'jiheyutulun': '🔗 集合与图论',
   'zuiyouhua': '📉 最优化方法',
